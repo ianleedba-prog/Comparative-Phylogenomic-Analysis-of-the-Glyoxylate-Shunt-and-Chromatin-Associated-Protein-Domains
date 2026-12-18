@@ -20,4 +20,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Files in data_kegg/ are retrieved from KEGG (© Kanehisa Laboratories), are not covered by the MIT License, and are subject to KEGG's terms of use (academic use only).
+---
+
+Input files in data_kegg/ (KEGG_Taxonomy_list.csv, rest.kegg.jp_list_module.txt) are retrieved from KEGG (© Kanehisa Laboratories), are not covered by the MIT License, and are subject to KEGG's terms of use (academic use only).
